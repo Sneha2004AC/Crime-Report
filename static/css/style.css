@@ -1,0 +1,19 @@
+body{ font-family: Arial, Helvetica, sans-serif; margin:0; padding:0;
+background:#f4f6f8 }
+.nav{ background:#1b2430; color:#fff; padding:10px 16px }
+.nav a{ color:#fff; margin-right:12px; text-decoration:none }
+.container{ max-width:900px; margin:20px auto; padding:20px; background:#fff;
+border-radius:8px }
+.btn{ display:inline-block; padding:8px 12px; background:#1b72e3; color:#fff;
+border-radius:6px; text-decoration:none; border:none }
+.btn.outline{ background:transparent; border:1px solid #1b72e3; color:#1b72e3 }
+.table{ width:100%; border-collapse:collapse; margin-top:12px }
+.table th, .table td{ border:1px solid #ddd; padding:8px; text-align:left }
+.messages .flash{ padding:8px; margin-bottom:8px; border-radius:4px }
+.flash.success{ background:#e6ffed; color:#0b7a36 }
+.flash.danger{ background:#ffe9e9; color:#9b1a1a }
+.evidence{ max-width:300px; display:block; margin-top:10px }
+.link-btn{ background:none; border:none; color:#1b72e3; cursor:pointer; padding:
+0 }
+form label{ display:block; margin-top:8px }
+input, textarea, select{ width:100%; padding:8px; margin-top:4px; boxsizing:border-box }
